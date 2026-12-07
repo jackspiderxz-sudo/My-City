@@ -1,0 +1,6 @@
+{
+  "name": "திண்டுக்கல் மாவட்டம் - அதிகாரப்பூர்வ வழிகாட்டி",
+  "description": "Dindigul District Citizen Portal PWA offering direct access to official dindigul.nic.in services, emergency helplines, recruitment, announcements, tenders, tourism, and taluk directories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
